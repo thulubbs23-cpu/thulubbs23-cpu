@@ -16,7 +16,7 @@
   <img src="https://github.com/thulubbs23-cpu.png" width="150" alt="Lữ Anh Thư"/>
 </p>
 
-<h1 align="center">👋 Hi, I'm Lữ Anh Thư</h1>
+<h1 align="center">👋 Hi, I'm Anh Thư</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=667EEA&center=true&vCenter=true&width=750&lines=Business+Analysis+Student+%F0%9F%8E%93;Business+%26+Data+Analytics+%F0%9F%93%8A;Power+BI+%7C+SQL+%7C+Python;Turning+Data+into+Business+Insights+%F0%9F%92%A1;Always+Learning+%26+Improving+%F0%9F%9A%80" />
